@@ -1,0 +1,237 @@
+[
+  {
+    "role": "Analyst \u2013 Gen AI / Python",
+    "company_name": null,
+    "location": "Noida",
+    "seniority_level": "Fresher",
+    "employment_type": null,
+    "required_skills": [
+      "Generative AI",
+      "Machine Learning",
+      "Python",
+      "LLMs",
+      "NLP",
+      "SQL",
+      "Analytical skills",
+      "Problem-solving"
+    ],
+    "preferred_skills": [
+      "LangChain",
+      "Vector databases",
+      "APIs",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Git",
+      "Docker",
+      "MLOps"
+    ],
+    "experience_required": "0-6 Months minimum",
+    "salary_range": null,
+    "currency": null,
+    "job_description_summary": "Seeking fresh graduates with strong Generative AI, Machine Learning, and Python skills to build, evaluate, and optimize AI-driven solutions, including LLMs and NLP applications, for business use cases.",
+    "key_responsibilities": [
+      "Work on Generative AI use cases",
+      "Develop solutions using Python and AI/ML libraries",
+      "Assist in building NLP-based applications",
+      "Perform data preprocessing, feature engineering, model validation",
+      "Collaborate with cross-functional teams",
+      "Conduct research on latest AI/Gen AI trends",
+      "Support deployment and monitoring of AI models",
+      "Document processes, models, and results"
+    ],
+    "education_required": "Bachelor\u2019s or master\u2019s degree in Computer Science, Data Science, Statistics, Mathematics, or related field",
+    "posted_date": null
+  },
+  {
+    "role": "AI/ML Engineer",
+    "company_name": null,
+    "location": "Remote",
+    "seniority_level": "Senior",
+    "employment_type": null,
+    "required_skills": [
+      "Python",
+      "ML model deployment",
+      "Generative AI",
+      "Cloud technologies",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "TensorFlow",
+      "PyTorch",
+      "MLOps"
+    ],
+    "preferred_skills": [
+      "Scala",
+      "Java"
+    ],
+    "experience_required": "6+ years",
+    "salary_range": null,
+    "currency": null,
+    "job_description_summary": "Develop and deploy production-ready ML models, including Generative AI, leveraging Python, cloud platforms, MLOps, and frameworks like TensorFlow/PyTorch.",
+    "key_responsibilities": [
+      "Develop and deploy ML models in production",
+      "Build end-to-end model development and deployment",
+      "Work with Generative AI",
+      "Utilize cloud technologies, CI/CD, Docker, Kubernetes",
+      "Apply advanced ML frameworks (TensorFlow, PyTorch)",
+      "Implement MLOps tools and best practices"
+    ],
+    "education_required": "Technical Graduation (BCA/MCA/B.E/B.Tech)",
+    "posted_date": null
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "company_name": "Firstsource Solutions Limited",
+    "location": null,
+    "seniority_level": null,
+    "employment_type": null,
+    "required_skills": [
+      "Generative AI",
+      "TensorFlow",
+      "PyTorch",
+      "Python",
+      "Machine Learning",
+      "NLP",
+      "Computer Vision",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Data Preprocessing",
+      "Model Evaluation",
+      "Problem Solving",
+      "Communication"
+    ],
+    "preferred_skills": [
+      "GANs",
+      "VAEs",
+      "Ethical AI",
+      "Bias Mitigation",
+      "MLOps"
+    ],
+    "experience_required": "Proven experience",
+    "salary_range": null,
+    "currency": null,
+    "job_description_summary": "Design, develop, and deploy advanced machine learning models specializing in generative AI to create high-quality, human-like content. Collaborate with cross-functional teams to integrate these models into products, enhancing capabilities and delivering value to clients.",
+    "key_responsibilities": [
+      "Develop, train, and optimize generative AI models",
+      "Collaborate with product managers, software engineers, and data scientists",
+      "Conduct research on generative AI advancements",
+      "Implement and maintain scalable machine learning pipelines",
+      "Evaluate and fine-tune models",
+      "Perform data preprocessing, augmentation, and annotation",
+      "Troubleshoot and resolve model-related issues",
+      "Document model architecture, training processes, and performance metrics"
+    ],
+    "education_required": "Bachelor's or Master's degree in Computer Science, Machine Learning, Artificial Intelligence, or related field",
+    "posted_date": null
+  },
+  {
+    "role": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+    "company_name": "Mercor",
+    "location": "Remote",
+    "seniority_level": null,
+    "employment_type": "Contract",
+    "required_skills": [
+      "Professional domain expertise",
+      "Written communication",
+      "Grammar",
+      "Spelling"
+    ],
+    "preferred_skills": [],
+    "experience_required": "4+ years professional experience",
+    "salary_range": "$90\n\u2013$150/hour",
+    "currency": "USD",
+    "job_description_summary": "Mercor connects elite creative and technical talent with leading AI research labs. This contract position involves creating tasks and deliverables, diagnosing and solving real issues, and contributing expertise to cutting-edge AI research, working independently and remotely.",
+    "key_responsibilities": [
+      "Create tasks and deliverables regarding common requests within your professional domain",
+      "Diagnose and solve real issues in your domain to support AI lab advancements",
+      "Contribute expertise to cutting-edge AI research",
+      "Work independently and remotely on your own schedule"
+    ],
+    "education_required": null,
+    "posted_date": null
+  },
+  {
+    "role": "Account Development Representative",
+    "company_name": "MongoDB",
+    "location": "Malaysia",
+    "seniority_level": "Entry-level",
+    "employment_type": null,
+    "required_skills": [
+      "Self-starter",
+      "Communication",
+      "Time management",
+      "Fast-paced environment",
+      "Technology aptitude"
+    ],
+    "preferred_skills": [
+      "Academic background",
+      "Database familiarity",
+      "Web server familiarity",
+      "Open source technology",
+      "Salesforce.com"
+    ],
+    "experience_required": null,
+    "salary_range": null,
+    "currency": null,
+    "job_description_summary": "The Account Development Representative (ADR) at MongoDB works with Sales and Marketing to identify and qualify new opportunities, serving as a crucial first step for a career in sales. The role involves generating pipeline, conducting discovery and qualification, and contributing to the company's growth.",
+    "key_responsibilities": [
+      "Identify high-potential businesses",
+      "Develop and lead inbound and outbound campaigns",
+      "Develop sales and product knowledge",
+      "Interact with IT and business decision makers",
+      "Update lead and prospect activity in Salesforce",
+      "Set qualified introductory meetings",
+      "Nurture early phase opportunities",
+      "Exceed monthly and quarterly opportunity quota",
+      "Build relationships with marketing and Account Executives",
+      "Invest in self-development"
+    ],
+    "education_required": "Strong and progressive academic background",
+    "posted_date": null
+  },
+  {
+    "role": "Store Manager",
+    "company_name": "H&M Group",
+    "location": "Mumbai, Pune, Gujarat, Indore",
+    "seniority_level": "Manager",
+    "employment_type": "Full-time",
+    "required_skills": [
+      "Retail Management",
+      "Operations",
+      "Leadership",
+      "Team Development",
+      "Coaching",
+      "Customer Centricity",
+      "Sales Planning",
+      "Sales Analysis",
+      "Analytical Skills",
+      "Problem Solving",
+      "Communication",
+      "Data Analysis",
+      "Flexibility",
+      "Solution Oriented",
+      "Fashion Trends",
+      "Commerciality",
+      "Visual Merchandising",
+      "Market Awareness"
+    ],
+    "preferred_skills": [],
+    "experience_required": "Experience in retail management",
+    "salary_range": null,
+    "currency": null,
+    "job_description_summary": "Oversee the entire customer experience, ensuring high visual and commercial standards. Lead the store team to deliver outstanding customer experience, drive sales, analyze performance, manage operations, and develop staff while staying updated on market trends.",
+    "key_responsibilities": [
+      "Oversee customer experience and visual/commercial standards",
+      "Lead store team to deliver outstanding customer experience and promote products",
+      "Analyze sales performance, set goals, and optimize results",
+      "Manage scheduling and store maintenance",
+      "Recruit, onboard, and develop team",
+      "Stay updated on fashion trends, customer preferences, and competitors",
+      "Represent brand positively during customer interactions"
+    ],
+    "education_required": null,
+    "posted_date": null
+  }
+]
